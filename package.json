@@ -1,0 +1,20 @@
+{
+  "name": "sass-project",
+  "version": "1.0.0",
+  "description": "It's a SASS project",
+  "keywords": [
+    "sass",
+    "css"
+  ],
+  "license": "MIT",
+  "author": "AFEX Interns",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "sass src:dist",
+    "watch": "sass --watch src:dist"
+  },
+  "devDependencies": {
+    "sass": "^1.92.1"
+  }
+}
